@@ -1,7 +1,9 @@
 # Tsundere Helper
 
-Pomocnik do albumu w Shakes & Fidget.
+A scrapbook helper for Shakes & Fidget.
 
-Pobierz najnowszy `TsundereHelper.exe` z zakładki **Releases**. Program sam sprawdza nowe wersje i aktualizuje się po kliknięciu „Aktualizuj”.
+Download the latest `TsundereHelper.exe` from **Releases**. The program checks for new versions by itself and updates after you click "Update now".
 
-Dane programu są zapisywane w `%APPDATA%\.tsunderehelper`.
+Program data is stored in `%APPDATA%\.tsunderehelper`.
+
+The interface is available in English and Polish (Settings → Language).
